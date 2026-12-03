@@ -13,6 +13,12 @@ The public catalog includes Getter Robo Daikessen English **0.8.33**.
 Automatic downloads the public patch and verifies its hash and the complete
 patched image. Both sources produce the same English disc. No new Retro Trans app release is needed.
 
+## Verification for 0.8.33
+
+Retro Trans Automatic 0.5.23 downloaded the public full patch and the upgrade from v0.8.32. Both installs produced the tested v0.8.33 BIN and a matching CUE. The 663,111,120-byte BIN has SHA-256
+`bdda740836c0f0e2ae90554f5891cb7dcb849cc4260884652758651c6bfc54d0`.
+[Catalog validation run](https://github.com/retro-trans/retro-trans-tools/actions/runs/47182336484).
+
 ## Verification for 0.8.32
 
 Retro Trans 0.5.23 downloaded the public full patch and the v0.8.30 upgrade
