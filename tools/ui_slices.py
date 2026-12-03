@@ -21,6 +21,7 @@ SKIP = {'exe_8002121E', 'exe_80082C68', 'exe_8003A7C6',   # binary noise
         'exe_8003A7C7', 'exe_8001E8ED', 'exe_8001ED0D', 'exe_8002E5FA',
         'flight_800DEF6D', 'flight_800E777D', 'briefing_800B1FA8', 'battle_800AA922',
         'exe_80080B6C', 'exe_80080B6D',
+        'exe_80082E90',      # Genki unlock password compared to the saved name
         'exe_8008078C',      # symbol glyph list (font)
         'battle_800AA8BC'}   # full-width digit table used to print numbers                  # kanji glyph lookup table (font)
 WEAPONS = (0x800126F4, 0x80015B8C)               # weapon records 0x34, name field 32

@@ -4,6 +4,12 @@
 
 - Updated the project and release credits to use the nickname pow.
 
+## 0.8.33
+
+- Restored the original three-hiragana Genki name check for the Shin Getter 1
+  Armageddon variant. The English patch had translated the internal password
+  as "Fine". The build now excludes this gameplay value from UI translation.
+
 ## 0.8.32
 
 - Set the title-screen copyright to read "Bandai Visual / Tecnosoft" with

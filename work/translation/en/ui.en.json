@@ -4599,15 +4599,6 @@
   "en": "Nobody"
  },
  {
-  "id": "exe_80082E90",
-  "file": "exe",
-  "addr": "80082E90",
-  "room": 8,
-  "refs": 1,
-  "kind": "ui",
-  "en": "Fine"
- },
- {
   "id": "exe_80082E98",
   "file": "exe",
   "addr": "80082E98",
